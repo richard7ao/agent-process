@@ -51,6 +51,6 @@ another agent check it first.
 
 ## The two things it needs
 
-**Somewhere to write requests down.** The request ledger is the file I use for step 2, and the rules that go with it. If you use it, one agent gives out the numbers, and the rest write "no number" until it does.
+**Somewhere to write requests down.** One file that all your agents can open is enough. One agent gives out the numbers, and the rest write "no number" until it does.
 
 **A second agent for step 6.** If you only have one, open a new chat. Give it the work and what you asked for, and none of the conversation that made it. That's a second look, but it's still the same model, so it can miss the same things. Check anything that matters yourself.
